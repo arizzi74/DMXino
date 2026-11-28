@@ -1,0 +1,22 @@
+# Build output
+/build/
+/.arduino/
+/.pio/
+*.elf
+*.hex
+*.bin
+*.eep
+*.map
+
+# Local configuration and device identities
+.env
+.env.*
+.dmxino-identity/
+DmxDeviceIdentity.h
+*.pem
+*.key
+
+# Editor and system files
+.DS_Store
+*.swp
+__pycache__/
