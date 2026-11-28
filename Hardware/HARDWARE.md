@@ -145,7 +145,7 @@ In normal operation, hold **ESP REBOOT** for five seconds to clear the station c
 | ATmega D8 / D9 | OLED software I²C SDA / SCL |
 | ATmega D10 / D11 | Tested OLED supply / return |
 
-The ESP8266 firmware uses hardware timer 1 with UART1, initializes start code and all 512 slots to zero and enables DE after initialization. The Arduino CLI build targets `esp8266:esp8266:generic` with 4 MB flash and a 1 MB LittleFS partition. The ATmega build targets `arduino:avr:uno`. Full build flags, upload notes and the encrypted HTTP protocol are in the [project README](../README.md).
+The ESP8266 firmware uses hardware timer 1 with UART1, initializes start code and all 512 slots to zero and enables DE after initialization. The Arduino CLI build targets `esp8266:esp8266:generic` with 4 MB flash and a 1 MB LittleFS partition. The ATmega build targets `arduino:avr:uno`. See the [project README](../README.md#firmware-and-builds) for build flags and upload notes, and the [IP control protocol](../PROTOCOL.md) for the encrypted HTTP API.
 
 ## 8. Bring-up and validation
 
