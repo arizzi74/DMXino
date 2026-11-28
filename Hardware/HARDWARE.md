@@ -163,7 +163,7 @@ The tested LED PAR used start address `d017`. Its first four slots were verified
 | 19 | Green |
 | 20 | Blue |
 
-The bench tests verified Wi-Fi control, physical RGB output, zero-level blackout, OLED status and the Wi-Fi reset across a power cycle. Instrumented waveform timing at the XLR remains a separate test. See the [bench results](../README.md#bench-results).
+The bench tests verified Wi-Fi control, physical RGB output, zero-level blackout, OLED status and the Wi-Fi reset across a power cycle. Instrumented waveform timing at the XLR remains a separate test. See the [bench results](BENCH_RESULTS.md).
 
 ## 9. References
 
