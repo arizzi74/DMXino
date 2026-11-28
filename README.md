@@ -4,13 +4,15 @@ DMXino is a one-universe Wi-Fi DMX512 controller for a RobotDyn-compatible UNO W
 
 ## Wiring guide
 
-![System architecture showing the ESP8266 driving DMX and the ATmega328P controlling the OLED](Hardware/01-system-architecture.png)
+Select a diagram to open its full-size view.
+
+[![System architecture showing the ESP8266 driving DMX and the ATmega328P controlling the OLED](Hardware/previews/01-system-architecture.png)](Hardware/01-system-architecture.png)
 
 ### Board headers
 
 Use the 12-pin **ESP header** for ESP8266 GPIO2 and GPIO4. Use the Arduino power header for MAX485 power and the ATmega digital header for the OLED. Match the labels on your board revision before wiring.
 
-![UNO WiFi R3 header locator showing ESP GPIO2 and GPIO4, Arduino 5V and GND, and ATmega D8 through D11](Hardware/02-board-header-locator.png)
+[![UNO WiFi R3 header locator showing ESP GPIO2 and GPIO4, Arduino 5V and GND, and ATmega D8 through D11](Hardware/previews/02-board-header-locator.png)](Hardware/02-board-header-locator.png)
 
 ### ESP8266 to MAX485
 
@@ -23,7 +25,7 @@ Use the 12-pin **ESP header** for ESP8266 GPIO2 and GPIO4. Use the Arduino power
 
 Tie `/RE` to VCC, leave `RO` open, and connect a 10 kΩ resistor from DE to GND. Use a 5 V MAX485 module whose DI and DE inputs accept 3.3 V signals without 5 V pull-ups. GPIO2 must stay HIGH during ESP8266 boot.
 
-![MAX485 schematic showing the four harness wires, the receiver-disable jumper and the DE pull-down](Hardware/03-esp8266-rs485-wiring.png)
+[![MAX485 schematic showing the four harness wires, the receiver-disable jumper and the DE pull-down](Hardware/previews/03-esp8266-rs485-wiring.png)](Hardware/03-esp8266-rs485-wiring.png)
 
 ### DMX output and termination
 
@@ -35,7 +37,7 @@ Tie `/RE` to VCC, leave `RO` open, and connect a 10 kΩ resistor from DE to GND.
 
 On the prototype fixture, the male connector marked **OUT** is the DMX input. Place a 120 Ω terminator across pins 2 and 3 at the end of the chain.
 
-![MAX485-to-XLR wiring and 120-ohm termination at the last fixture](Hardware/04-dmx-xlr-and-termination.png)
+[![MAX485-to-XLR wiring and 120-ohm termination at the last fixture](Hardware/previews/04-dmx-xlr-and-termination.png)](Hardware/04-dmx-xlr-and-termination.png)
 
 ### ATmega328P to OLED
 
@@ -48,7 +50,7 @@ On the prototype fixture, the male connector marked **OUT** is the DMX input. Pl
 
 The SSD1306 display uses software I²C at address `0x3C`. This GPIO-powered wiring is for the prototype's 5 V-compatible module with current draw under 20 mA, including startup. Check the power and logic requirements of any replacement module.
 
-![OLED schematic showing D11 to GND, D10 to VCC, D9 to SCL and D8 to SDA](Hardware/05-oled-wiring.png)
+[![OLED schematic showing D11 to GND, D10 to VCC, D9 to SCL and D8 to SDA](Hardware/previews/05-oled-wiring.png)](Hardware/05-oled-wiring.png)
 
 ### DIP routing
 
@@ -63,7 +65,7 @@ Disconnect power before switching modes. Keep the DMX cable unplugged during ini
 
 Reset the ESP8266 after selecting bootloader mode.
 
-![DIP switch positions for normal operation, ATmega and ESP8266 uploads, and ESP8266 monitoring](Hardware/06-dip-switch-modes.png)
+[![DIP switch positions for normal operation, ATmega and ESP8266 uploads, and ESP8266 monitoring](Hardware/previews/06-dip-switch-modes.png)](Hardware/06-dip-switch-modes.png)
 
 See the [full hardware guide](Hardware/HARDWARE.md) for pinout references and electrical details.
 
